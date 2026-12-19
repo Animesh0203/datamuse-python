@@ -1,9 +1,9 @@
 README.md
 setup.py
+datamuse-python/DatamusePython.py
+datamuse-python/__init__.py
 datamuse_python.egg-info/PKG-INFO
 datamuse_python.egg-info/SOURCES.txt
 datamuse_python.egg-info/dependency_links.txt
 datamuse_python.egg-info/requires.txt
 datamuse_python.egg-info/top_level.txt
-datamusepython/DatamusePython.py
-datamusepython/__init__.py
